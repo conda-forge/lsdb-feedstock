@@ -9,8 +9,8 @@ source:
   - url: https://pypi.org/packages/source/h/hats/hats-{{ version }}.tar.gz
     sha256: fb4734ae94c2c5f3f38429d34f434fc23b84527659b67e76e9c8bf41e66d1781
     folder: hats
-  - url: https://files.pythonhosted.org/packages/b9/02/7be7be2590d39d7effd3e4b60dc620aed1117ef3a77915d204021b9921c9/hats-{{ version }}.tar.gz
-    sha256: fb4734ae94c2c5f3f38429d34f434fc23b84527659b67e76e9c8bf41e66d1781
+  - url: https://pypi.org/packages/source/h/hats_import/hats_import-{{ version }}.tar.gz
+    sha256: d4d9532740bad0f5f0111f65dde6f3a511857f03f6abc5e820ba8fe89f432468
     folder: hats-import
   - url: https://pypi.org/packages/source/l/lsdb/lsdb-{{ version }}.tar.gz
     sha256: 8d53d85626a9b8d7f27d73992d95f7860cf6e01cc3faa8050353ea42f30866d8
