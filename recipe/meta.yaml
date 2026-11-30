@@ -92,7 +92,7 @@ outputs:
         - python >={{ python_min }}
         - dask >=2025.3.0
         - deprecated
-        - hats >={{ version }},<0.12
+        - hats ~={{ version }}
         - lsst-sphgeom
         - nested-pandas >=0.7.0,<0.8.0
         - numpy
@@ -135,7 +135,7 @@ outputs:
         - dask-core >=2024.3.0,<2025.4.0
         - deprecated
         - distributed
-        - hats >={{ version }},<0.12
+        - hats ~={{ version }}
         - ipykernel
         - nested-pandas >=0.7.0,<0.8.0
         - numpy >=2.2.0,<3
